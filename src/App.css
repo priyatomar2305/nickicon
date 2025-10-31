@@ -1,0 +1,56 @@
+:root{
+  --bg-1: #f6fbff;
+  --primary: #0066ff;
+  --accent: #00c6ff;
+  --muted: #6b7280;
+  --panel: rgba(255,255,255,0.92);
+}
+
+/* base */
+html,body,#root{height:100%}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial; background: linear-gradient(180deg,var(--bg-1),#ffffff); color:#0f172a; -webkit-font-smoothing:antialiased; padding-top:72px}
+
+/* NAV */
+.site-nav{
+  background: linear-gradient(90deg,var(--primary),var(--accent));
+  box-shadow: 0 6px 18px rgba(2,6,23,0.08);
+}
+.brand{
+  width:44px; height:44px; border-radius:8px;
+  display:grid; place-items:center; color:#fff; font-weight:700;
+  background: linear-gradient(135deg,var(--accent),var(--primary));
+}
+.brand-text .muted{color:rgba(255,255,255,0.9); font-size:12px}
+
+/* HERO */
+.hero{
+  min-height:72vh; display:flex; align-items:center;
+  background-image: radial-gradient(600px 220px at 10% 20%, rgba(0,198,255,0.06), transparent),
+                    radial-gradient(500px 200px at 95% 80%, rgba(0,102,255,0.06), transparent);
+}
+.pill{background:rgba(255,255,255,0.12); color:#fff; border-radius:999px; padding:6px 12px}
+.hero-title{font-size:2.4rem; font-weight:800; margin-top:12px; line-height:1.02}
+.gradient-text{background:linear-gradient(90deg,var(--primary),var(--accent)); -webkit-background-clip:text; color:transparent}
+.lead.muted, .muted{color:var(--muted)}
+
+/* Panels & cards */
+.panel{background:var(--panel); border:0; border-radius:12px; box-shadow:0 12px 30px rgba(2,6,23,0.06); padding:18px}
+.feature{background:#fff; border-radius:8px; padding:10px; text-align:center; box-shadow:0 6px 14px rgba(2,6,23,0.04); font-weight:600}
+.small-card{border-radius:10px; box-shadow:0 8px 18px rgba(2,6,23,0.04)}
+
+/* tick */
+.tick{width:44px;height:44px;border-radius:8px; background:linear-gradient(90deg,var(--accent),var(--primary)); color:#fff; display:grid; place-items:center; font-weight:700}
+
+/* reveal animations */
+.reveal{opacity:0; transform:translateY(18px); transition:all 650ms cubic-bezier(.22,.9,.3,1)}
+.reveal.is-visible{opacity:1; transform:none}
+
+/* responsive tweaks */
+@media (max-width: 767px){
+  .hero-title{font-size:1.6rem}
+  .brand-text{display:none}
+  body{padding-top:64px}
+}
+
+/* footer */
+footer{background:transparent; border-top:1px solid rgba(2,6,23,0.04); color:var(--muted)}
