@@ -98,7 +98,7 @@ export default function App() {
                 </a>
                 <a
                   href="#contact"
-                  className="btn btn-outline-light btn-lg rounded-pill"
+                  className="btn btn-outline-dark btn-lg rounded-pill"
                 >
                   Contact Sales
                 </a>
